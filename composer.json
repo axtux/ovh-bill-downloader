@@ -1,0 +1,9 @@
+{
+    "name": "ovh-bill-downloader/app",
+    "description": "OVH Bill Downloader",
+    "require": {
+        "ovh/ovh": "^3.0",
+        "guzzlehttp/guzzle": "^7.5",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
